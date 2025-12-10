@@ -1,1 +1,1 @@
-module.exports=['Georgia','New York','Texas'];
+module.exports=['Georgia'];
