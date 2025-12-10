@@ -1,0 +1,1 @@
+module.exports=function(l){let s=0;if(l.email!=='N/A')s+=30;if(l.phone!=='N/A')s+=30;if(l.website&&(l.website.includes('/products')||l.website.includes('/collections')))s+=20;if(l.snippet&&l.snippet.length>40)s+=10;return s;};

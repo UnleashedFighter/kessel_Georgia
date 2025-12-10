@@ -1,0 +1,2 @@
+const axios=require('axios');require('dotenv').config();
+module.exports=async d=>{try{await axios.post(process.env.SHEET_WEBHOOK,d);console.log('→ SENT',d.brand_name);}catch(e){console.log('Sheet Error:',e.message);}};

@@ -1,0 +1,1 @@
+module.exports=function(l){let b=5000;if(l.score>=70)b+=50000;if(l.score>=50)b+=20000;return b;};
